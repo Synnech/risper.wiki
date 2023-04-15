@@ -1,4 +1,4 @@
-  <h1 align="center">Risper</h1>
+  <h1 align="center">Risper Documentation</h1>
 <br/>
 <p align="center">
   <img  width="170" height="170" src="https://i.ibb.co/7pLgDkQ/small-synnech-high-resolution-logo-color-on-transparent-background.png" alt="Synnech logo">
@@ -9,7 +9,7 @@
 
 <div align = center>
 
-[Link]: # 'https://github.com/Synnech/risper/wiki/Getting-Started'
+[Link]: https://github.com/Synnech/risper/wiki/Getting-Started
 [<kbd> <br> **Get Started** <br> </kbd>][Link]
 
 </div>
