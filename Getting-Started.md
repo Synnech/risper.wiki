@@ -10,7 +10,7 @@ The following prerequisites are required for Risper to function properly:
 * [Microsoft Visual C++ 2015-2019 Redistributable 64 Bit](https://aka.ms/vs/16/release/vc_redist.x64.exe)
 
 # Installation
-1. Download [**Risper.Installer.Exe**](https://github.com/Synnech/risper/releases).
+1. Download [**Risper.Installer.exe**](https://github.com/Synnech/risper/releases).
 2. Run **Risper.Installer.exe**.
 3. Agree to the End-User License Agreement (EULA).
 4. Select the installation directory.
